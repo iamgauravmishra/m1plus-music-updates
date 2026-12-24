@@ -4,6 +4,9 @@ This repository hosts firmware releases for the Shanling M1 Plus. Download `upda
 `SHA256SUMS` from [Releases](https://github.com/iamgauravmishra/m1plus-music-updates/releases),
 verify the checksum, and install using the player's System Update menu.
 
+The [user guide (PDF)](https://github.com/iamgauravmishra/m1plus-music-updates/releases/latest/download/M1Plus-Music-User-Guide.pdf)
+covers installing, updating, the features and going back to the official firmware.
+
 This work is based on [imfing/m1plus-music](https://github.com/imfing/m1plus-music). Thanks to
 imfing and all upstream contributors. Source development is maintained separately.
 
