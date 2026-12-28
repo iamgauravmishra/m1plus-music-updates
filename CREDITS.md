@@ -3,7 +3,7 @@
 This firmware is a modified edition of [imfing/m1plus-music](https://github.com/imfing/m1plus-music)
 (MIT) by Xin ([@imfing](https://github.com/imfing)), who wrote most of the code here. The full git
 history is kept, with each commit's author. This edition's additions are by
-[@iamgauravmishra](https://github.com/iamgauravmishra), under the same [MIT license](https://github.com/iamgauravmishra/m1plus-music-navidrome/blob/main/LICENSE). If
+[@iamgauravmishra](https://github.com/iamgauravmishra), under the same [MIT license](https://github.com/iamgauravmishra/m1plus-music-extra/blob/main/LICENSE). If
 M1+ Music is useful to you, you can support imfing on [Ko-fi](https://ko-fi.com/imfing).
 
 Each borrowed piece is also credited in its source file header and module doc.
@@ -41,13 +41,13 @@ come from its MIT versions.
 
 ## Fonts and icons
 
-- Inter (SIL OFL 1.1): [assets/fonts/OFL-Inter.txt](https://github.com/iamgauravmishra/m1plus-music-navidrome/blob/main/assets/fonts/OFL-Inter.txt).
-- Source Han Sans (SIL OFL 1.1): [assets/fonts/OFL-SourceHanSans.txt](https://github.com/iamgauravmishra/m1plus-music-navidrome/blob/main/assets/fonts/OFL-SourceHanSans.txt).
-- Jost, for the VU meter (SIL OFL 1.1): [assets/vu/OFL-Jost.txt](https://github.com/iamgauravmishra/m1plus-music-navidrome/blob/main/assets/vu/OFL-Jost.txt).
+- Inter (SIL OFL 1.1): [assets/fonts/OFL-Inter.txt](https://github.com/iamgauravmishra/m1plus-music-extra/blob/main/assets/fonts/OFL-Inter.txt).
+- Source Han Sans (SIL OFL 1.1): [assets/fonts/OFL-SourceHanSans.txt](https://github.com/iamgauravmishra/m1plus-music-extra/blob/main/assets/fonts/OFL-SourceHanSans.txt).
+- Jost, for the VU meter (SIL OFL 1.1): [assets/vu/OFL-Jost.txt](https://github.com/iamgauravmishra/m1plus-music-extra/blob/main/assets/vu/OFL-Jost.txt).
 - Source Sans, in the PDF user guide only (SIL OFL 1.1):
   [adobe-fonts/source-sans](https://github.com/adobe-fonts/source-sans).
-- Lucide (ISC; its Feather-derived icons MIT): [assets/icons/lucide/LICENSE](https://github.com/iamgauravmishra/m1plus-music-navidrome/blob/main/assets/icons/lucide/LICENSE).
-- Tabler Icons (MIT, Copyright (c) 2020-2026 Paweł Kuna): [assets/icons/tabler/LICENSE](https://github.com/iamgauravmishra/m1plus-music-navidrome/blob/main/assets/icons/tabler/LICENSE).
+- Lucide (ISC; its Feather-derived icons MIT): [assets/icons/lucide/LICENSE](https://github.com/iamgauravmishra/m1plus-music-extra/blob/main/assets/icons/lucide/LICENSE).
+- Tabler Icons (MIT, Copyright (c) 2020-2026 Paweł Kuna): [assets/icons/tabler/LICENSE](https://github.com/iamgauravmishra/m1plus-music-extra/blob/main/assets/icons/tabler/LICENSE).
 - The radio glyph, redrawn from [IconPark](https://github.com/bytedance/IconPark) "radio"
   (Copyright ByteDance, [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)).
 - [Simple Icons](https://simpleicons.org) (CC0-1.0): the Last.fm and DLNA marks.
